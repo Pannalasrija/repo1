@@ -1,4 +1,3 @@
-public static void main (string args[])
+public static void main()
 {
-System.out.println("Hellow World");
-}
+system.out.println("hai");
